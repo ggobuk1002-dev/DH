@@ -1,0 +1,30 @@
+const header = document.querySelector('.site-header');
+const toggle = document.querySelector('.menu-toggle');
+const nav = document.querySelector('#site-nav');
+
+const setHeader = () => header.classList.toggle('scrolled', window.scrollY > 24);
+setHeader();
+window.addEventListener('scroll', setHeader, { passive: true });
+
+toggle.addEventListener('click', () => {
+  const isOpen = nav.classList.toggle('open');
+  toggle.setAttribute('aria-expanded', String(isOpen));
+});
+
+nav.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => {
+  nav.classList.remove('open');
+  toggle.setAttribute('aria-expanded', 'false');
+}));
+
+const speciesText = {
+  pterosaur: '하늘을 날던 생물이 땅에 남긴 흔적',
+  dinosaur: '당시 육상 생물의 이동 기록',
+  bird: '백악기 조류의 존재를 보여 주는 흔적'
+};
+document.querySelectorAll('.species button').forEach((button) => {
+  button.addEventListener('click', () => {
+    document.querySelectorAll('.species button').forEach((item) => item.classList.remove('active'));
+    button.classList.add('active');
+    button.querySelector('small').textContent = speciesText[button.dataset.species];
+  });
+});
