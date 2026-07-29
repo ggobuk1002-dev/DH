@@ -12,4 +12,6 @@
 
 `천연기념물_고성_덕명리_공룡발자국과_새발자국_화석산지_서비스/NM411_Tracksite_of_Dinosaurs_and_Birds_in_Deongmyeong-ri_Goseong.glb`
 
+`천연기념물_진주_충무공동_익룡새공룡발자국_화석산지_서비스/NM534_Tracksite_of_Pterosaurs,_Birds,_and_Dinosaurs_in_Chungmugong-dong,_Jinju_1_low.glb`
+
 전시의 임시 문구와 표식은 `index.html`에서 교체할 수 있으며, 색상·반응형 디자인은 `style.css`에 정리되어 있습니다.
